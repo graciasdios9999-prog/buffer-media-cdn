@@ -1,0 +1,83 @@
+{
+  "updated": "2026-11-29",
+  "note": "Videos rendered and uploaded. Buffer create_post failed: access token could not be validated. Not published.",
+  "videos_ready": [
+    {
+      "channel": "IA AL ALCANCE",
+      "title": "2026: Cien años sin ver el sol",
+      "species": "Proteus anguinus (proteo/olm)",
+      "duration_s": 238.72,
+      "url": "https://github.com/graciasdios9999-prog/buffer-media-cdn/releases/download/lote-20261129-proteo-memoria-higado/ia-proteo-2026.mp4"
+    },
+    {
+      "channel": "Refugio en la Palabra",
+      "title": "2026: Pidió memoria, no un milagro",
+      "theme": "ladrón en la cruz / acuérdate de mí",
+      "duration_s": 177.32,
+      "url": "https://github.com/graciasdios9999-prog/buffer-media-cdn/releases/download/lote-20261129-proteo-memoria-higado/refugio-memoria-2026.mp4"
+    },
+    {
+      "channel": "Anatomía del Engaño",
+      "title": "2026: El órgano que reconstruye su hueco",
+      "theme": "regeneración del hígado; cardo mariano, alcachofa, diente de león",
+      "duration_s": 217.6,
+      "url": "https://github.com/graciasdios9999-prog/buffer-media-cdn/releases/download/lote-20261129-proteo-memoria-higado/anatomia-higado-2026.mp4"
+    }
+  ],
+  "do_not_repeat": {
+    "animals": [
+      "hoacin",
+      "camarón mantis",
+      "okapi",
+      "aye-aye",
+      "pez arquero",
+      "barreleye",
+      "ave lira",
+      "caballito de mar",
+      "guácharo",
+      "calamar vampiro",
+      "dragón de Komodo",
+      "geco leopardo",
+      "jabalí",
+      "tiburón ballena",
+      "manta",
+      "guacamayo",
+      "panda",
+      "alpaca",
+      "oso negro",
+      "dragón de mar foliado",
+      "proteo",
+      "olm",
+      "Proteus anguinus"
+    ],
+    "faith": [
+      "oveja perdida",
+      "aceite de Eliseo",
+      "hacha del Jordán",
+      "techo abierto",
+      "terremoto de Elías",
+      "piedra desechada",
+      "lámpara de un solo paso",
+      "Dagón",
+      "última cena",
+      "Josías",
+      "Getsemaní",
+      "maná",
+      "burra de Balaam",
+      "Ana y Samuel",
+      "ladrón en la cruz"
+    ],
+    "body": [
+      "huesos",
+      "hioides",
+      "capsaicina",
+      "lágrimas",
+      "ácido del estómago",
+      "ciclo nasal",
+      "hígado regeneración",
+      "cardo mariano",
+      "alcachofa",
+      "diente de león"
+    ]
+  }
+}
